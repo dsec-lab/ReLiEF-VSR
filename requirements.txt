@@ -1,0 +1,9 @@
+# Install a matching CUDA/CPU PyTorch wheel for your platform first.
+torch==2.8.0
+torchvision==0.23.0
+numpy>=1.24,<3
+Pillow>=9.2
+matplotlib>=3.6,<4
+opencv-python>=4.5,<4.12
+face-alignment==1.4.1
+lpips==0.1.4

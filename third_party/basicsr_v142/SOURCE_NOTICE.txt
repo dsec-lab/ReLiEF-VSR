@@ -1,0 +1,16 @@
+BasicSR v1.4.2 source attribution for the portable BasicVSR backend
+Upstream commit 651835a1b9d38dbbdaf45750f56906be2364f01a
+https://github.com/XPixelGroup/BasicSR/tree/651835a1b9d38dbbdaf45750f56906be2364f01a
+License: Apache-2.0, reproduced in LICENSE.txt.
+BasicVSR: K. C. K. Chan et al., CVPR 2021.
+https://openaccess.thecvf.com/content/CVPR2021/html/Chan_BasicVSR_The_Search_for_Essential_Components_in_Video_Super-Resolution_and_Beyond_CVPR_2021_paper.html
+
+Original Git blobs
+basicsr/archs/basicvsr_arch.py  ed7b824eae108a9bcca57f1c14dd0d8afafc4f58
+basicsr/archs/spynet_arch.py    4c7af133daef0496b79a57517e1942d06f2d0061
+basicsr/archs/arch_util.py      11b82a74e84e0e76e5b6e6dec4cad692c972ff63
+
+This directory extracts BasicVSR, ConvResidualBlocks, SpyNet and their required tensor operations.
+The extraction removes registry decorators, IconVSR, and optional CUDA and deformable convolution imports.
+Flow warp specifies ij grid indexing. Standalone SpyNet loads weights on CPU via the weights-only reader.
+Network layers, temporal propagation, reconstruction and checkpoint parameter names follow upstream.

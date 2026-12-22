@@ -1,0 +1,11 @@
+# Used by the BasicSR v1.4.2 import registry, image/video data and native training.
+# Install the root requirements first to select the correct torch/torchvision build.
+numpy>=1.24,<2
+opencv-python>=4.5,<4.12
+scipy>=1.10,<1.16
+PyYAML>=5.4
+requests>=2.25
+tqdm>=4.60
+# Optional upstream data backends and logging
+lmdb
+tensorboard
